@@ -1,0 +1,15 @@
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\bin\Debug\net10.0\PracticaBasica.exe
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\bin\Debug\net10.0\PracticaBasica.deps.json
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\bin\Debug\net10.0\PracticaBasica.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\bin\Debug\net10.0\PracticaBasica.dll
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\bin\Debug\net10.0\PracticaBasica.pdb
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\obj\Debug\net10.0\PracticaBasica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\obj\Debug\net10.0\PracticaBasica.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\obj\Debug\net10.0\PracticaBasica.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\obj\Debug\net10.0\PracticaBasica.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\obj\Debug\net10.0\PracticaBasica.sourcelink.json
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\obj\Debug\net10.0\PracticaBasica.dll
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\obj\Debug\net10.0\refint\PracticaBasica.dll
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\obj\Debug\net10.0\PracticaBasica.pdb
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\obj\Debug\net10.0\PracticaBasica.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\PracticaBasica\PracticaBasica\obj\Debug\net10.0\ref\PracticaBasica.dll
